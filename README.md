@@ -45,3 +45,7 @@ At the end of Chapter 21 the suite reports 40 tests and 92 assertions.
 - Some short demonstration files from the book (for example the PHP experiments of Chapter 2 and the temporary probe tests of
   Chapter 17) are not part of the final project and are not included.
 - The application was run locally. It was not deployed to a public server.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE).
